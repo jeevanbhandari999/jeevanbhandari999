@@ -13,8 +13,7 @@
 <p align="center">
   <a href="mailto:bhandarijeevan320@gmail.com">Email</a> ·
   <a href="https://www.linkedin.com/in/jeevan-bhandari/">LinkedIn</a> ·
-  <a href="https://www.jeevanbhandari999.com.np/">Portfolio</a> ·
-  <a href="https://github.com/jeevanbhandari999">GitHub</a>
+  <a href="https://www.jeevanbhandari999.com.np/">Portfolio</a> 
 </p>
 
 <p align="center">

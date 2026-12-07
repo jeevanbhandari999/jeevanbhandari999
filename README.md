@@ -1,50 +1,71 @@
+
 <p align="center">
-  <img alt="Hi, I'm Jeevan Bhandari. Flutter Developer, Swift Developer, Full Stack Developer" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&duration=3000&pause=1000&color=0EA5E9&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Jeevan+Bhandari;Flutter+Developer;Swift+Developer;Full+Stack+Developer">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=0EA5E9&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Jeevan+Bhandari;Flutter+%26+Native+iOS+Developer;Building+Apps+That+Matter"
+    alt="Hi, I'm Jeevan Bhandari"
+  />
 </p>
 
-<h3 align="center">Flutter · Dart · Swift · Firebase · Supabase · GraphQL · React · Node.js · Go</h3>
+<p align="center">
+  <strong>Mobile Developer · Flutter · Native iOS · Backend Development</strong>
+</p>
 
 <p align="center">
-  <img alt="Location: Kathmandu, Nepal" src="https://img.shields.io/badge/Location-Kathmandu%2C%20Nepal-0EA5E9?style=flat-square">
+  <a href="mailto:bhandarijeevan320@gmail.com">Email</a> ·
+  <a href="https://www.linkedin.com/in/jeevan-bhandari/">LinkedIn</a> ·
+  <a href="https://www.jeevanbhandari999.com.np/">Portfolio</a> ·
+  <a href="https://github.com/jeevanbhandari999">GitHub</a>
+</p>
+
+<p align="center">
+  <img alt="Location" src="https://img.shields.io/badge/Kathmandu-Nepal-0EA5E9?style=flat-square&logo=googlemaps&logoColor=white">
 </p>
 
 ---
 
-### 👨‍💻 About Me
+### About Me
 
-I build **cross-platform mobile apps with Flutter** as well as **native IOS mobile apps with Swift** and full-stack web apps with React and Node.js. I care about clean code, smooth UI and apps that are easy to use.
+I'm a software developer focused on building **cross-platform mobile applications with Flutter** and **native iOS applications with Swift and SwiftUI**.
 
-- 📫 Email: [**bhandarijeevan320@gmail.com**](mailto:bhandarijeevan320@gmail.com)
-- 💼 LinkedIn: [**Jeevan Bhandari**](https://www.linkedin.com/in/jeevan-bhandari/)
-- 🌐 Portfolio: [**jeevanbhandari999.com.np**](https://www.jeevanbhandari999.com.np/)
+I also explore backend and frontend development, building scalable APIs and web applications. I enjoy working with clean architecture, thoughtful UI design, and solving real-world engineering problems.
+
+- Currently working with Flutter and native iOS development.
+- Exploring backend engineering with Go and PostgreSQL.
+- Interested in software architecture, performance, and scalable applications.
 
 ---
 
-### 🛠️ Tech Stack
-<h3 align="center">Mobile Development</h3>
+### Tech Stack
 
-<p align="center">
+**Mobile Development**
+
+<p>
   <img alt="Flutter" src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white">
   <img alt="Dart" src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white">
   <img alt="Swift" src="https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white">
   <img alt="SwiftUI" src="https://img.shields.io/badge/SwiftUI-007AFF?style=for-the-badge&logo=swift&logoColor=white">
+</p>
+
+**State Management**
+
+<p>
   <img alt="BLoC" src="https://img.shields.io/badge/BLoC-4A5568?style=for-the-badge">
   <img alt="Riverpod" src="https://img.shields.io/badge/Riverpod-3B5BDB?style=for-the-badge">
   <img alt="GetX" src="https://img.shields.io/badge/GetX-8A2BE2?style=for-the-badge">
 </p>
 
-<h3 align="center">Frontend Development</h3>
+**Frontend Development**
 
-<p align="center">
+<p>
   <img alt="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB">
   <img alt="Redux" src="https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white">
   <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
-  <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white">
+  <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white">
 </p>
 
-<h3 align="center">Backend Development & Database</h3>
+**Backend & Database**
 
-<p align="center">
+<p>
   <img alt="Go" src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white">
   <img alt="Node.js" src="https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white">
   <img alt="Express.js" src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white">
@@ -54,20 +75,25 @@ I build **cross-platform mobile apps with Flutter** as well as **native IOS mobi
   <img alt="Supabase" src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white">
 </p>
 
-<h3 align="center">Tools & IDEs</h3>
+**Tools & Platforms**
 
-<p align="center">
-  <img alt="Visual Studio Code" src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white">
+<p>
+  <img alt="VS Code" src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white">
   <img alt="Xcode" src="https://img.shields.io/badge/Xcode-147EFB?style=for-the-badge&logo=xcode&logoColor=white">
-  <img alt="Android Studio" src="https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white">
+  <img alt="Android Studio" src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white">
   <img alt="Postman" src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white">
   <img alt="Figma" src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white">
-</p>
-
-<h3 align="center">Version Control & Platforms</h3>
-
-<p align="center">
   <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
   <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
   <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white">
+</p>
+
+---
+
+<p align="center">
+  <i>Building, learning, and improving — one commit at a time.</i>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=jeevanbhandari999&style=flat-square&color=0EA5E9&label=Profile+Views" alt="Profile Views">
 </p>

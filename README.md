@@ -1,8 +1,8 @@
 <p align="center">
-  <img alt="Hi, I'm Jeevan Bhandari. Flutter Developer, Full Stack Developer" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&duration=3000&pause=1000&color=0EA5E9&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Jeevan+Bhandari;Flutter+Developer;Full+Stack+Developer">
+  <img alt="Hi, I'm Jeevan Bhandari. Flutter Developer, Swift Developer, Full Stack Developer" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&duration=3000&pause=1000&color=0EA5E9&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Jeevan+Bhandari;Flutter+Developer;Swift+Developer;Full+Stack+Developer">
 </p>
 
-<h3 align="center">Flutter · Dart · Firebase · React · Node.js</h3>
+<h3 align="center">Flutter · Dart · Swift · Firebase · Supabase · GraphQL · React · Node.js · Go</h3>
 
 <p align="center">
   <img alt="Location: Kathmandu, Nepal" src="https://img.shields.io/badge/Location-Kathmandu%2C%20Nepal-0EA5E9?style=flat-square">
@@ -12,10 +12,11 @@
 
 ### 👨‍💻 About Me
 
-I build **cross-platform mobile apps with Flutter** and full-stack web apps with React and Node.js. I care about clean code, smooth UI and apps that are easy to use.
+I build **cross-platform mobile apps with Flutter** as well as **native IOS mobile apps with Swift** and full-stack web apps with React and Node.js. I care about clean code, smooth UI and apps that are easy to use.
 
 - 📫 Email: [**bhandarijeevan320@gmail.com**](mailto:bhandarijeevan320@gmail.com)
-- 💼 LinkedIn: [**jeevan-bhandari**](https://www.linkedin.com/in/jeevan-bhandari/)
+- 💼 LinkedIn: [**Jeevan Bhandari**](https://www.linkedin.com/in/jeevan-bhandari/)
+- 🌐 Portfolio: [**jeevanbhandari999.com.np**](https://www.jeevanbhandari999.com.np/)
 
 ---
 
